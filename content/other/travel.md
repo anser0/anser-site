@@ -36,8 +36,9 @@ weight = 1
 - [Intercollegiate Math Tournament](https://intercollegiatemathtournament.org/),
   Columbia University, February 28, 2026
 - [European Girls' Mathematical Olympiad](https://www.egmo.org/egmos/egmo15/),
-  Bourdeaux, France, April 9-15, 2026
+  Bordeaux, France, April 9-15, 2026
 - [International Mathematical Olympiad](https://www.imo-official.org/year_info.aspx?year=2026),
   Shanghai, China, July 11-21, 2026
 - [MISTI Japan](https://misti.mit.edu/japan),
   Kyoto University, June 1-August 23 2026
+- AMTRaK (Atlantic Meeting on Topology, Representation theory, and K-theory), University of Pennsylvania, October 23, 2026

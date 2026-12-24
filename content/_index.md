@@ -19,7 +19,8 @@ This semester, I'm helping run the [Putnam seminar](https://www.math.columbia.ed
 
 ## Upcoming and recent activities
 
-- AMTRaK (Atlantic Meeting on Topology, Representation theory, and K-theory),
-  University of Pennsylvania, October 23, 2026
+- [MIT Mystery Hunt](https://puzzles.mit.edu/), MIT, January 15-18, 2027
 - [Nebraska Conference for Undergraduate Wisdom in Mathematics](https://math.unl.edu/ncuwm/),
   University of Nebraska-Lincoln, January 29-31, 2027
+- [European Girls' Mathematical Olympiad](https://www.egmo.org/egmos/egmo16/),
+  Šibenik, Croatia, April 11-17, 2026
